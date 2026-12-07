@@ -1,0 +1,201 @@
+
+/* ========================================
+   ① ページ全体
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eaf3fc;
+    color: #344d65;
+    font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ② ヘッダー
+======================================== */
+
+header {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.brand {
+    color: #3569b4;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+h1 {
+    color: #244568;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+
+/* ========================================
+   ③ メインエリア
+======================================== */
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* ========================================
+   ④ カード
+======================================== */
+
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 18px rgba(36, 69, 104, 0.08);
+}
+
+h2 {
+    font-size: 21px;
+    color: #244568;
+    border-bottom: 2px solid #e1ebf5;
+    padding-bottom: 12px;
+    margin-top: 0;
+}
+
+.description {
+    color: #45617b;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   ⑤ 入力欄
+======================================== */
+
+textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ccd9e6;
+    border-radius: 10px;
+    background: #f8fbff;
+    color: #344d65;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.8;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #3569b4;
+}
+
+textarea:disabled {
+    background: #edf1f5;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   ⑥ ボタン
+======================================== */
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #3569b4;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #28558f;
+}
+
+button:disabled {
+    background: #a5b7ca;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   ⑦ 処理状況
+======================================== */
+
+#status {
+    color: #3569b4;
+    font-size: 14px;
+    text-align: center;
+}
+
+#status.error {
+    color: #c0392b;
+}
+
+
+/* ========================================
+   ⑧ AIの回答
+======================================== */
+
+#result {
+    min-height: 100px;
+    padding: 20px;
+    background: #f4f8fc;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   ⑨ 注意事項・フッター
+======================================== */
+
+.notice {
+    font-size: 13px;
+    color: #526b82;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #526b82;
+}
+
+
+/* ========================================
+   ⑩ スマートフォン対応
+======================================== */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+}

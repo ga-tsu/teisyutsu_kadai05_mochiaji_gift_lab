@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>持ち味ギフト LAB</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ヘッダー -->
+
+    <header>
+
+        <p class="brand">MOCHIAJI GIFT LAB</p>
+
+        <h1>持ち味の言語化</h1>
+
+        <p>
+            一人ひとりの感謝から、<br>
+            その人ならではの魅力を見つける。
+        </p>
+
+    </header>
+
+
+    <main>
+
+        <!-- エピソード入力エリア -->
+
+        <section class="card">
+
+            <h2>感謝のエピソード</h2>
+
+            <p class="description">
+                心に残っている言葉やエピソードを入力してください。
+            </p>
+
+            <textarea id="episodes" rows="12" maxlength="10000">【佐藤さん】
+新しい仕事に自信がなかったとき、「君ならできると思うよ」と言って仕事を任せてくれました。それ以来、新しい仕事にも自分から手を挙げられるようになりました。
+
+【田中さん】
+失敗を恐れていたとき、「まず小さくやってみよう」と背中を押してくれました。行動することの大切さを学びました。
+
+【鈴木さん】
+自分のアイデアに対して「それ、面白いね」と言ってくれました。自信を持って意見を発信できるようになりました。</textarea>
+
+            <button id="send" type="button">
+                持ち味を言語化する
+            </button>
+
+            <p id="status" role="status"></p>
+
+        </section>
+
+
+        <!-- AIの回答表示エリア -->
+
+        <section class="card">
+
+            <h2>AIが見つけた持ち味</h2>
+
+            <div id="result" aria-live="polite">
+
+                ここにAIからの回答を表示。
+
+            </div>
+
+        </section>
+
+
+        <!-- 注意事項 -->
+
+        <p class="notice">
+
+            ※ 個人の学習・実験用アプリです。<br>
+
+            実在する人物の情報や機密情報は入力しないでください。
+
+        </p>
+
+    </main>
+
+
+    <!-- フッター -->
+
+    <footer>
+
+        持ち味ギフト LAB — Ver.0.2
+
+    </footer>
+
+
+    <!-- jQueryの読み込み -->
+
+    <script
+        src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous">
+    </script>
+
+
+    <!-- 自分で作成したJavaScriptの読み込み -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
