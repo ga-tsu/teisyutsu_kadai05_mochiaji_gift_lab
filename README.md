@@ -15,7 +15,7 @@
 
 ## ③アプリのデプロイURL
 
-URL
+https://ga-tsu.github.io/teisyutsu_kadai05_mochiaji_gift_lab/
 
 ## ④工夫した点・こだわった点
 
